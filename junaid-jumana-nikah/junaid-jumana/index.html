@@ -39,6 +39,11 @@ D.addEventListener('auxclick',function(e){var a=e.target&&e.target.closest&&e.ta
 </script><style>
 /* seal doors: blurred placeholder so the invitation never shows through while the flower image loads */
 [data-door-left]>div:first-child>div:first-child,[data-door-right]>div:first-child>div:first-child{background:#ac988f url(data:image/webp;base64,UklGRs4BAABXRUJQVlA4IMIBAAAwCwCdASoiADwAPqlImkmmJKKhMrksyMAVCWcAvz70p/0dpSKAc5b4vdCqOMRQWeOY22kZRcakeg8tCMcaQLr37qkrKhnzHSQo1HwWFw+RcqVAtHeM43l+ORGfzv/NGyMZAAD+83jKeIpJuwiX5ktivlWUIliJ1foWVWByzUsvPeuITrMnQxsv4VkEqVpEPQu6ht/42h0idcw+UzsBV5GPHnpPtNCKZR1U8RaoTT2h8x6DNkwEAMyoV4KPDxKLO6Yi5PQVjfjAygRRGelA/LbRv9rfQLxpKuavQHb7RWu3+78SdaTZ1bAe9wTDXzq1qbMv9XrMz+ytLMK0ZKntApllwIVPANbj7PyCcq2JvpaRbygwabhaV/EnAOmKdVUjySI1GvhtCetRHJTNRb5GEKHzTdTvYmLggEfoUNoAm3emoAdbhxbIhozvW4ofXbTrYV43nOEpWKAGjfQU5ZUdVrwMXTMTawzoBMKZaaG8yQlXbRJ4ybh2A81IKZb/5wTG78UUeDMbWSeHm2jjOm+WyyfAhrU3rohyoZlvXAzjNxmZzDCcDJ8zZ2yduNej4FJAedGcMJGRu34tOT2z9cXolALAAAA=) center/cover no-repeat}
+/* seal opening: keep it smooth on phones */
+[data-door-left],[data-door-right],[data-env-stage]{will-change:transform}
+[data-frag],[data-wax-crumb],[data-seal-spark],[data-twine-left],[data-twine-right]{will-change:transform,opacity}
+[role=dialog]:has(button[disabled]) .cover-breeze,[role=dialog]:has(button[disabled]) .cover-petals{display:none}
+[data-env-intro] .backdrop-blur-sm{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(251,246,241,.94)}
 .nk-back{animation:nkIn .9s cubic-bezier(.22,1,.36,1) .5s backwards;transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s,background-color .45s!important}
 .nk-back svg{transition:transform .45s cubic-bezier(.22,1,.36,1)}
 .nk-back:hover{transform:scale(1.08);box-shadow:0 6px 18px rgba(150,120,80,.25)}
