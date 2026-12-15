@@ -1,6 +1,7 @@
 {
   "trailingSlash": true,
   "redirects": [
-    { "source": "/", "destination": "/junaid-jumana/", "permanent": false }
+    { "source": "/", "destination": "/Junaid&Jumana-nikah/", "permanent": false },
+    { "source": "/junaid-jumana/:path*", "destination": "/Junaid&Jumana-nikah/:path*", "permanent": false }
   ]
 }
