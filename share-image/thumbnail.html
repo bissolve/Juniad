@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Source for the social share image (og-image.jpg). Rendered at 1200x630 to ../junaid-jumana-nikah/og-image.jpg by render.ps1. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Great+Vibes&family=Scheherazade+New:wght@400;700&display=block">
+<style>
+@font-face{font-family:"Layla Diwani";src:url("../junaid-jumana-nikah/l5e/LaylaDiwani.ttf") format("truetype");font-display:block}
+:root{
+  --paper:oklch(97.4% .011 75);
+  --ink:oklch(42% .03 75);
+  --gold:oklch(72% .105 82);
+  --gold-deep:oklch(52% .085 70);
+  --gold-light:oklch(89% .075 90);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1200px;height:630px;overflow:hidden;background:var(--paper)}
+.stage{position:relative;width:1200px;height:630px;overflow:hidden}
+
+/* the two flower doors of the envelope, as on the seal screen */
+.door{position:absolute;top:0;height:630px;width:600px;overflow:hidden}
+.door.l{left:0}.door.r{right:0}
+.door::before{content:"";position:absolute;inset:-40px 0;background:url("../junaid-jumana-nikah/assets/envelope-florals-CUTlukoC.webp") center/cover}
+.door.l::before{background-position:30% 40%}
+.door.r::before{background-position:70% 60%;transform:scaleX(-1)}
+.seam{position:absolute;top:0;bottom:0;left:599px;width:2px;background:linear-gradient(to bottom,transparent,var(--gold) 15%,var(--gold) 85%,transparent);opacity:.55}
+
+/* ivory card */
+.card{position:absolute;left:50%;top:50%;width:560px;height:520px;transform:translate(-50%,-50%);
+  background:var(--paper) url("../junaid-jumana-nikah/assets/paper-texture-DRbkIRcO.webp");background-size:256px;
+  border-radius:4px;box-shadow:0 24px 60px rgba(70,50,40,.28),0 4px 14px rgba(70,50,40,.18);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:96px 30px 34px}
+.card::before,.card::after{content:"";position:absolute;pointer-events:none}
+.card::before{inset:14px;border:1.5px solid color-mix(in oklab,var(--gold) 70%,transparent)}
+.card::after{inset:20px;border:1px solid color-mix(in oklab,var(--gold) 35%,transparent)}
+
+.seal{position:absolute;top:26px;left:50%;width:96px;height:96px;transform:translateX(-50%);filter:drop-shadow(0 6px 10px rgba(90,60,20,.35))}
+.seal img{width:100%;height:100%;display:block}
+.seal span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-bottom:4px;
+  font-family:"Great Vibes",cursive;font-size:34px;color:color-mix(in oklab,var(--gold-deep) 85%,var(--ink));
+  text-shadow:0 1px 0 color-mix(in oklab,var(--gold-light) 80%,transparent),0 -1px 1px color-mix(in oklab,var(--gold-deep) 70%,black)}
+
+.kicker{font-family:"Cinzel",serif;font-size:17px;letter-spacing:.42em;color:var(--gold-deep);margin-right:-.42em}
+.ar{font-family:"Scheherazade New","Amiri",serif;direction:rtl;font-size:60px;line-height:1.5;margin-top:0;background:linear-gradient(100deg,var(--gold-deep) 20%,var(--gold) 45%,var(--gold-light) 52%,var(--gold) 60%,var(--gold-deep) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ar .amp{font-family:"Great Vibes",cursive;font-size:44px;margin:0 16px;vertical-align:4px}
+.en{font-family:"Great Vibes",cursive;font-size:54px;line-height:1.05;color:var(--ink);margin-top:-6px}
+.en .amp{color:var(--gold)}
+.orn{display:flex;align-items:center;gap:12px;margin:16px 0 14px;color:var(--gold)}
+.orn i{display:block;width:92px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn i:last-child{transform:scaleX(-1)}
+.date{font-family:"Cinzel",serif;font-size:27px;letter-spacing:.2em;color:var(--ink);margin-right:-.2em}
+.date b{font-weight:400;color:var(--gold);margin:0 10px}
+.place{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;color:color-mix(in oklab,var(--ink) 80%,white);margin-top:8px}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="door l"></div><div class="door r"></div><div class="seam"></div>
+  <div class="card">
+    <div class="seal"><img src="../junaid-jumana-nikah/assets/wax-seal-BzPGq_Zi.webp" alt=""><span>J&amp;J</span></div>
+    <p class="kicker">NIKAH INVITATION</p>
+    <p class="ar">جنيد<span class="amp">&amp;</span>جمانة زهراء</p>
+    <p class="en">Junaid <span class="amp">&amp;</span> Jumana Zahra</p>
+    <div class="orn"><i></i><svg width="44" height="14" viewBox="0 0 64 20" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M32 3c3 3.5 3 10.5 0 14-3-3.5-3-10.5 0-14Z" fill="currentColor" fill-opacity=".25"/><path d="M30 10c-6-6-13-6-18 0 5 6 12 6 18 0Z"/><path d="M34 10c6-6 13-6 18 0-5 6-12 6-18 0Z"/></svg><i></i></div>
+    <p class="date">07<b>·</b>01<b>·</b>2027</p>
+    <p class="place">Thursday, 11:00 AM · Markaz, Karanthur, Kozhikode</p>
+  </div>
+</div>
+</body>
+</html>
