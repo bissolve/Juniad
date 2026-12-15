@@ -5,8 +5,9 @@ What this is
   A ready website. Plain files only: no server code, no database, nothing to install.
 
 How to put it online
-  1. Upload EVERYTHING in this folder (index.html, the "assets" folder and the
-     "l5e" folder) as it is. Keep the folder names exactly the same.
+  1. The website lives in the "junaid-jumana" folder (index.html, "assets", "l5e").
+     On Vercel the project's Root Directory is this folder, and vercel.json sends
+     the bare domain to /junaid-jumana/. Live link: https://junaid.bissolve.com/junaid-jumana/
   2. Suggested address: https://junaid-jumana.bissolve.com
      - Subdomain: point the subdomain to this folder as its root.
      - Or as a folder on the main site: https://bissolve.com/junaid-jumana/
